@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Kai</h1>
-<h3 align="center">Software Engineering Student | Working Full Stack at Ahuora Centre for Smart Energy Systems</h3>
+<h3 align="center">Full-Stack Developer at Ahuora | BE(Hons) in Software Engineering, University of Waikato</h3>
 
 
 - 🔭 I’m currently working on **Digital Twin Platform for decarbonisation, using simulations to optimise industrial energy efficiency**
